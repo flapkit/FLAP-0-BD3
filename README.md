@@ -33,7 +33,7 @@ All files are provided in editable source formats.
 
 ## Licensing
 
-- Hardware license: CERN-OHL-S v2  
+- Hardware license: [CERN Open Hardware Licence Version 2 – Permissive (CERN-OHL-P-2.0)](LICENSE-HARDWARE)  
 - Software license: MIT  
 - Documentation license: CC-BY-SA-4.0  
 
@@ -55,7 +55,7 @@ FLAP-0 BD3 is a foundational FPGA CubeSat development board intended for educati
 
 ## Citation
 
-Flapmax. (n.d.). *FLAP-0 BD3: Open FPGA CubeSat Development Board* (BD3 Rev 01) [Open hardware design]. GitHub. https://github.com/flapkit/FLAP-0-BD3
+Flapmax. *FLAP-0 BD3: Open FPGA CubeSat Development Board*. GitHub. <https://github.com/flapkit/FLAP-0-BD3>
 
 ## Related works
 
