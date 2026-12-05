@@ -22,20 +22,13 @@ BD3 serves as the foundational hardware platform in the FLAP-0 family.
 
 ## Repository Contents
 
-- Schematics  
-- PCB layout files  
-- Bill of materials  
-- Assembly outputs  
-- Software and reference designs  
-- Documentation and lab materials  
-
-All files are provided in editable source formats.
+The [board layout](hardware/bd3_rev01/pcb) is provided as a BRD file. The [schematic](hardware/bd3_rev01/schematics) and [assembly drawings](hardware/bd3_rev01/assembly) are PDFs. The [bills of materials](hardware/bd3_rev01/bom) are Excel workbooks.
 
 ## Licensing
 
 - Hardware license: [CERN Open Hardware Licence Version 2 – Permissive (CERN-OHL-P-2.0)](LICENSE-HARDWARE)  
-- Software license: MIT  
-- Documentation license: CC-BY-SA-4.0  
+- Software license: [MIT](LICENSE-SOFTWARE)
+- Documentation license: [CC-BY-SA-4.0](LICENSE-DOCUMENTATION)
 
 ## Open Source Hardware Certification
 
@@ -47,7 +40,6 @@ FLAP-0 BD3 is certified as **Open Source Hardware** by the Open Source Hardware 
 - Certification UID. [US002794](https://certification.oshwa.org/us002794.html)  
 - Documentation repository. https://github.com/flapkit/FLAP-0-BD3  
 
-All design files, schematics, PCB layouts, bill of materials, and documentation are publicly available in editable formats in accordance with OSHWA certification requirements.
 
 ## Disclaimer
 

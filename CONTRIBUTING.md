@@ -49,8 +49,8 @@ This project adheres to a Code of Conduct that all contributors are expected to 
 
 1. Clone the repository
 2. Review the hardware design files in `hardware/bd3_rev01/`
-3. Check manufacturing outputs in `manufacturing/bd3_rev01_release/`
-4. Refer to documentation in `docs/`
+3. Review the manufacturing release status in `manufacturing/bd3_rev01_release/README.md`
+4. Consult the schematic and assembly drawings in `hardware/bd3_rev01/`
 
 ## Questions?
 
@@ -61,7 +61,7 @@ If you have questions about contributing, please:
 ## License
 
 By contributing, you agree that your contributions will be licensed under the same licenses as the project:
-- Hardware: CERN-OHL-S v2
+- Hardware: CERN-OHL-P-2.0
 - Software: MIT
 - Documentation: CC-BY-SA-4.0
 
