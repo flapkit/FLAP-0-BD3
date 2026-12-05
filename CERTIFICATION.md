@@ -7,7 +7,7 @@ FLAP-0 BD3 is certified as **Open Source Hardware** by the Open Source Hardware 
 - **Certification Authority**: OSHWA
 - **Project Name**: FLAP-0 BD3 – Open FPGA CubeSat Board
 - **Hardware Version**: BD3 Rev 01
-- **Certification UID**: To be added once issued
+- **Certification UID**: OSHWA US002794
 - **Documentation Repository**: https://github.com/flapkit/FLAP-0-BD3
 
 ## Compliance
