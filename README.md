@@ -59,4 +59,4 @@ If you use FLAP-0 BD3 in academic or research work, please cite the repository a
 
 ## Contact
 
- Email: info@flapkit.org  
+ Email: info@flapmax.com  

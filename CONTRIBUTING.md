@@ -56,7 +56,7 @@ This project adheres to a Code of Conduct that all contributors are expected to 
 
 If you have questions about contributing, please:
 - Open an issue with the "question" label
-- Contact the maintainers at info@flapkit.org
+- Contact the maintainers at info@flapmax.com
 
 ## License
 
