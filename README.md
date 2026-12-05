@@ -34,11 +34,10 @@ The [board layout](hardware/bd3_rev01/pcb) is provided as a BRD file. The [schem
 
 FLAP-0 BD3 is certified as **Open Source Hardware** by the Open Source Hardware Association (OSHWA)
 
-- Certification authority. OSHWA  
 - Project name. FLAP-0 BD3 – Open FPGA CubeSat Board  
 - Hardware version. BD3 Rev 01  
 - Certification UID. [US002794](https://certification.oshwa.org/us002794.html)  
-- Documentation repository. https://github.com/flapkit/FLAP-0-BD3  
+- Website. https://www.flapkit.org 
 
 
 ## Disclaimer
