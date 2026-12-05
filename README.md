@@ -44,7 +44,7 @@ FLAP-0 BD3 is certified as **Open Source Hardware** by the Open Source Hardware 
 - Certification authority. OSHWA  
 - Project name. FLAP-0 BD3 – Open FPGA CubeSat Board  
 - Hardware version. BD3 Rev 01  
-- Certification UID. To be added once issued  
+- Certification UID. [US002794](https://certification.oshwa.org/us002794.html)  
 - Documentation repository. https://github.com/flapkit/FLAP-0-BD3  
 
 All design files, schematics, PCB layouts, bill of materials, and documentation are publicly available in editable formats in accordance with OSHWA certification requirements.
@@ -55,8 +55,21 @@ FLAP-0 BD3 is a foundational FPGA CubeSat development board intended for educati
 
 ## Citation
 
-If you use FLAP-0 BD3 in academic or research work, please cite the repository and reference this hardware version.
+Flapmax. (n.d.). *FLAP-0 BD3: Open FPGA CubeSat Development Board* (BD3 Rev 01) [Open hardware design]. GitHub. https://github.com/flapkit/FLAP-0-BD3
+
+## Related works
+
+| Year | Work | Venue and format |
+| --- | --- | --- |
+| 2025 | Dave Ojika (Flapmax) and Shreya Mehrotra (Altera). *Mission-Critical AI in Space and Sky: SWaP-Constrained Intelligence With RISC-V-Controlled FPGA SoCs*. | [RISC-V Summit North America — Technical presentation](https://riscvsummit2025.sched.com/event/28OU7/mission-critical-ai-in-space-and-sky-swap-constrained-intelligence-with-risc-v-controlled-fpga-socs-dr-dave-ojika-flapmax-shreya-mehrotra-altera) |
+| 2026 | Dave Ojika (Flapmax), Nitesh Bakhati, Paolo D’Alessandro, Jonathan Gutmann, Antonio Marrero-Acosta, Srinidhi Magesh (University of Florida), Aidan Osuch, Joel Lee, Jin Kay Teo (UCLA), Ben Cragin, Salvador Goya Perloiro, Lillian Kwon, Eric Lim, Maria Nolle, and Isabella Pier (USC). *FLAP-0: Lessons from Designing a KiboCUBE-Class Mission Using a Modular, AI-Native CubeSat Architecture*. | [IEEE SMC-IT/SCC — Research contribution SCC 43](https://smcit-scc.space/track/smc-it-scc-2026-papers) |
+| 2026 | Dave Ojika (Flapmax), Paolo D’Alessandro, Nitesh Bakhati, Antonio Marrero-Acosta, Jonathan Gutmann, Srinidhi Magesh (University of Florida), Ben Cragin (USC), and Joel Lee (UCLA). *FLAP-0: Lessons from Designing a KiboCUBE-Class Mission Using a Modular, AI-Native CubeSat Architecture*. | [40th Annual Small Satellite Conference — Flash talk, SSC26-FT-68](https://smallsat.org/conference/flash-talks/) |
+| 2026 | Nitesh Bakhati, Paolo D’Alessandro (University of Florida), Aidan Osuch (UCLA), Ben Cragin, Isabella Pier (USC), and Dave Ojika (Flapmax). *Mission Computing: Bounded Runtime Orchestration for Heterogeneous FPGA-Based Spacecraft Computing*. | [IEEE High Performance Extreme Computing Conference (HPEC) — Research contribution 332](https://ieee-hpec.org/ieee-hpec-2026-agenda/) |
+| 2026 | Maria Nolle and Salvador Goya Perloiro (USC). *Bounded Reconfiguration for Embedded Autonomy Using an AI-Native Control Stack*. | [embedded world North America — RISC-V Track, technical presentation](https://embedded-world-na.com/conference-program/) |
+| 2026 | Dave Ojika, Srinidhi Magesh (Flapmax), Leonidas Kosmidis, Iker Fernandez Andonegui, Marc Solé i Bonet, Eric Rufart Blasco (Barcelona Supercomputing Center and Universitat Politècnica de Catalunya), Projjal Gupta, Herman Lam (NSF SHREC and University of Florida), Aidan Osuch (UCLA), Eric Lim, Isabella Pier, and Ben Cragin (USC). *Agentic Mission Computing for Autonomous Earth Observation*. | [ESA Φ-lab — Agentic AI for Earth Observation, Berlin — Oral presentation, Session 2 (PDF)](https://agentic-eo.berlin/assets/slides/oral/2_4.pdf) |
+| 2026 | Leonidas Kosmidis, Iker Fernandez Andonegui, and Marc Solé i Bonet (Barcelona Supercomputing Center and Universitat Politècnica de Catalunya). *FLAP-0: An Interactive Platform for Agentic Earth Observation*. | [ESA Φ-lab — Agentic AI for Earth Observation, Berlin — Featured Demo 20](https://agentic-eo.berlin/programme/schedule/) |
+| 2026 | Maria Nolle, Dave Ojika, Jin Kay Teo, Joel Lee, Aidan Osuch, Lillian Kwon, Eric Lim, Isabella Pier, Salvador Goya Perloiro, Ben Cragin, Paolo D’Alessandro, and Dany Rashwan (USC, UCLA, Flapmax). *Towards a Mission-Aware Space-Edge Extension of Quantum-Centric Supercomputing for Scientific AI*. | [IBM/IEEE CAS-EDS AI Compute Symposium — Accepted poster abstract, IBM T.J. Watson Research Center](https://research.ibm.com/events/ai-compute-symposium-2026) |
 
 ## Contact
 
- Email: info@flapmax.com  
+info@flapmax.com
