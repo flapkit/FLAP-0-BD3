@@ -46,7 +46,9 @@ FLAP-0 BD3 is a foundational FPGA CubeSat development board intended for educati
 
 ## Citation
 
-Flapmax. *FLAP-0 BD3: Open FPGA CubeSat Development Board*. GitHub. <https://github.com/flapkit/FLAP-0-BD3>
+If you use this board design, please cite it as below.
+
+*Flapmax. FLAP-0 BD3: Open FPGA CubeSat Development Board*. GitHub. <https://github.com/flapkit/FLAP-0-BD3>
 
 ## Related works
 
