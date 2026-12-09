@@ -67,4 +67,4 @@ If you use this board design, please cite it as below.
 
 info@flapmax.com
 
-website: https://www.flapkit.org
+https://www.flapkit.org
